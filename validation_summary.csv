@@ -1,0 +1,6 @@
+Rule ID,Description,Status,Fail Count,Total Rows
+V1,Order ID format (UT-XXXXXX),Pass,0,346
+V3,Quantity is positive integer,Fail,1,346
+V4,Discount % between 0-100,Pass,0,346
+V7,"If Status='Delivered', Del Date must exist",Pass,0,346
+V9,"Warehouse is only Mumbai, Delhi, or Bangalore",Pass,0,346
